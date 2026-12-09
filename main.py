@@ -45,7 +45,7 @@ def audit(joke: str) -> list[str]:
     office_words = ("office", "printer", "ceo", "management", "meeting")
     if not any(word in lowered for word in office_words):
         problems.append("joke is not plainly about office life")
-    stock = ("monday", "coffee", "inbox zero", "synergy", "per my last")
+    stock = ("monday", "coffee", "inbox zero", "synergy", "per my last", "circle back")
     for phrase in stock:
         if phrase in lowered:
             problems.append(f"joke leans on stock phrase {phrase}")
